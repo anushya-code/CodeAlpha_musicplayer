@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090711">
+  <title>VYBE – Feel Every Beat</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="background-orb orb-one"></div>
+  <div class="background-orb orb-two"></div>
+
+  <div class="app-shell">
+    <aside class="sidebar" aria-label="Main navigation">
+      <button class="brand" type="button" data-view="home" aria-label="VYBE home">
+        <span class="brand-icon" aria-hidden="true">
+          <span></span><span></span><span></span><span></span>
+        </span>
+        <span class="brand-copy"><strong>VYBE</strong><small>Feel Every Beat</small></span>
+      </button>
+
+      <nav class="nav-list">
+        <button class="nav-item active" type="button" data-view="home">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>
+          <span>Home</span>
+        </button>
+        <button class="nav-item" type="button" data-view="search">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/></svg>
+          <span>Search</span>
+        </button>
+        <button class="nav-item" type="button" data-view="library">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v14H4zM8 9h8M8 13h5"/></svg>
+          <span>Your Library</span>
+        </button>
+        <button class="nav-item" type="button" data-view="favourites">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.9-8.6a5.5 5.5 0 0 0-.1-7.8z"/></svg>
+          <span>Favourites</span>
+        </button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <button class="nav-item" type="button" data-view="settings">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.9l.1.1-1.8 1.8-.1-.1a1.7 1.7 0 0 0-1.9-.3 1.7 1.7 0 0 0-1 1.6v.2H9v-.2a1.7 1.7 0 0 0-1-1.6 1.7 1.7 0 0 0-1.9.3l-.1.1-1.8-1.8.1-.1A1.7 1.7 0 0 0 4.6 15a1.7 1.7 0 0 0-1.6-1H3v-4h.2a1.7 1.7 0 0 0 1.6-1 1.7 1.7 0 0 0-.3-1.9L4.4 7l1.8-1.8.1.1A1.7 1.7 0 0 0 8.2 5a1.7 1.7 0 0 0 1-1.6V3h4v.4A1.7 1.7 0 0 0 14 5a1.7 1.7 0 0 0 1.9-.3l.1-.1L17.8 7l-.1.1a1.7 1.7 0 0 0-.3 1.9 1.7 1.7 0 0 0 1.6 1h.2v4H19a1.7 1.7 0 0 0 .4 1z"/></svg>
+          <span>Settings</span>
+        </button>
+        <div class="mini-profile"><span>JR</span><div><strong>Jay R</strong><small>Premium</small></div></div>
+      </div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar">
+        <button id="mobileMenu" class="mobile-menu" type="button" aria-label="Open menu">
+          <svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+        <div class="welcome">
+          <p id="greeting">Good evening</p>
+          <h1 id="viewTitle">Discover your vibe</h1>
+        </div>
+        <div class="search-wrap">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/></svg>
+          <input id="searchInput" type="search" placeholder="Search songs, artists..." autocomplete="off">
+        </div>
+        <button id="topFavourite" class="top-favourite" type="button" aria-label="Show favourites">
+          <svg viewBox="0 0 24 24"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.9-8.6a5.5 5.5 0 0 0-.1-7.8z"/></svg>
+        </button>
+      </header>
+
+      <div id="dashboard" class="dashboard">
+        <section class="hero">
+          <div class="hero-copy">
+            <span class="hero-tag">FEATURED MIX</span>
+            <h2>Where rhythm<br>meets your soul</h2>
+            <p>A handpicked Tamil instrumental journey for every moment.</p>
+            <button id="heroPlay" class="primary-button" type="button">
+              <svg viewBox="0 0 24 24"><path d="m8 5 11 7-11 7z"/></svg>
+              Play mix
+            </button>
+          </div>
+          <div class="hero-art" aria-hidden="true">
+            <div class="hero-ring ring-one"></div>
+            <div class="hero-ring ring-two"></div>
+            <div class="hero-disc"><span>V</span></div>
+          </div>
+        </section>
+
+        <section class="mood-section content-section">
+          <div class="section-heading"><div><span class="eyebrow">YOUR MOOD</span><h2>How do you feel?</h2></div></div>
+          <div id="moodList" class="mood-list"></div>
+        </section>
+
+        <section class="content-section">
+          <div class="section-heading"><div><span class="eyebrow">HANDPICKED</span><h2>Trending Tamil Beats</h2></div><button class="text-button" type="button" data-view="library">View all</button></div>
+          <div id="trendingGrid" class="music-grid"></div>
+        </section>
+
+        <section class="content-section">
+          <div class="section-heading"><div><span class="eyebrow">YOUR HISTORY</span><h2>Recently played</h2></div><button id="clearRecent" class="text-button" type="button">Clear</button></div>
+          <div id="recentList" class="track-list"></div>
+        </section>
+      </div>
+
+      <section id="libraryView" class="library-view hidden" aria-label="Music library">
+        <div class="section-heading"><div><span class="eyebrow">DISCOVER</span><h2 id="libraryTitle">All music</h2></div></div>
+        <div id="libraryGrid" class="music-grid"></div>
+      </section>
+    </main>
+
+    <aside class="player-panel" aria-label="Now playing and up next">
+      <div class="now-playing-heading"><span>NOW PLAYING</span><button id="panelFavourite" class="heart-button" type="button" aria-label="Favourite current song"><svg viewBox="0 0 24 24"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.9-8.6a5.5 5.5 0 0 0-.1-7.8z"/></svg></button></div>
+      <div class="player-cover-wrap"><img id="playerCover" src="assets/covers/vybe-1.svg" alt="Album cover"><div class="player-glow"></div></div>
+      <div class="player-track"><h2 id="playerTitle">Midnight Ezhil</h2><p id="playerArtist">VYBE Originals</p></div>
+      <div class="visualizer" id="visualizer" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <div class="progress-group">
+        <input id="progressBar" class="range" type="range" min="0" max="100" value="0" aria-label="Seek">
+        <div class="time-row"><span id="currentTime">0:00</span><span id="duration">0:00</span></div>
+      </div>
+      <div class="player-controls">
+        <button id="shuffleButton" class="control-button" type="button" aria-label="Shuffle" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M16 3h5v5M4 20l6-6M21 16v5h-5M4 4l6 6M21 4l-7 7"/></svg></button>
+        <button id="previousButton" class="control-button skip" type="button" aria-label="Previous"><svg viewBox="0 0 24 24"><path d="M6 5v14M18 6l-9 6 9 6z"/></svg></button>
+        <button id="playButton" class="play-button" type="button" aria-label="Play"><svg class="play-symbol" viewBox="0 0 24 24"><path d="m8 5 11 7-11 7z"/></svg><svg class="pause-symbol" viewBox="0 0 24 24"><path d="M7 5h4v14H7zM14 5h4v14h-4z"/></svg></button>
+        <button id="nextButton" class="control-button skip" type="button" aria-label="Next"><svg viewBox="0 0 24 24"><path d="M18 5v14M6 6l9 6-9 6z"/></svg></button>
+        <button id="repeatButton" class="control-button" type="button" aria-label="Repeat" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="m17 2 4 4-4 4M3 11V9a3 3 0 0 1 3-3h15M7 22l-4-4 4-4M21 13v2a3 3 0 0 1-3 3H3"/></svg></button>
+      </div>
+      <div class="volume-row"><button id="muteButton" class="control-button volume-button" type="button" aria-label="Mute"><svg viewBox="0 0 24 24"><path d="M11 4 6.5 8H3v8h3.5l4.5 4zm4 4a6 6 0 0 1 0 8M18 5a10 10 0 0 1 0 14"/></svg></button><input id="volumeBar" class="range volume-range" type="range" min="0" max="1" step=".01" value=".75" aria-label="Volume"></div>
+      <div class="up-next"><div class="up-next-heading"><span>UP NEXT</span><button id="clearQueue" type="button">Clear</button></div><div id="upNextList" class="up-next-list"></div></div>
+    </aside>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <audio id="audioPlayer" preload="metadata"></audio>
+  <script src="script.js"></script>
+</body>
+</html>
